@@ -436,26 +436,12 @@ window.addEventListener("resize", () => {
     clearTimeout(resizeTimer);
 
     resizeTimer = setTimeout(() => {
-
-        console.log("Layout updated");
-
+        // Layout updated
     }, 250);
 
 });
 
-/* ==================================================
-   CONSOLE BRANDING
-================================================== */
 
-console.log(
-    "%cThe Heaven Palace",
-    "color:#d4af37;font-size:24px;font-weight:bold;"
-);
-
-console.log(
-    "%cPremium Family Restaurant & Cafe",
-    "color:white;font-size:14px;"
-);
 
 
 /* ========================================
