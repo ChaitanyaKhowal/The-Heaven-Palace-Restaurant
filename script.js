@@ -82,10 +82,10 @@ function initMobileMenu() {
         hamburger.classList.toggle("active");
         navLinks.classList.toggle("active");
 
-        document.body.style.overflow =
-            navLinks.classList.contains("active")
-                ? "hidden"
-                : "auto";
+        const isActive = navLinks.classList.contains("active");
+        hamburger.setAttribute("aria-expanded", isActive ? "true" : "false");
+
+        document.body.style.overflow = isActive ? "hidden" : "auto";
     });
 
     document.querySelectorAll(".nav-links a")
@@ -95,6 +95,7 @@ function initMobileMenu() {
 
                 hamburger.classList.remove("active");
                 navLinks.classList.remove("active");
+                hamburger.setAttribute("aria-expanded", "false");
 
                 document.body.style.overflow = "auto";
             });

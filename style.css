@@ -391,6 +391,9 @@ h4 {
     gap: 6px;
 
     cursor: pointer;
+    background: none;
+    border: none;
+    padding: 0;
 }
 
 .hamburger span {
